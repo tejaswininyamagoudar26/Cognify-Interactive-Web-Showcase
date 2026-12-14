@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 1: Basic HTML5 Page | Cognify Showcase</title>
+  </head>
+  <body style="font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; color: #0f172a; background-color: #f8fafc; margin: 0; padding: 32px 20px;">
+    <main style="max-width: 780px; margin: 0 auto; background: #ffffff; padding: 32px; border-radius: 12px; border: 1px solid #e2e8f0;">
+      <header>
+        <p style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: #4f46e5; font-weight: 700; margin: 0 0 8px;">
+          Task 01 — Semantic HTML5 Document
+        </p>
+        <h1 style="margin: 0 0 12px; font-size: 2rem; color: #0f172a;">
+          Foundations of Clean HTML5 Markup
+        </h1>
+        <p style="margin: 0 0 24px; color: #475569; font-size: 1.05rem;">
+          This page demonstrates a well-formed HTML5 document using standard structural elements,
+          clear heading hierarchy, descriptive paragraphs, and accessible imagery.
+        </p>
+      </header>
+
+      <section>
+        <h2 style="font-size: 1.35rem; color: #1e293b; margin-top: 24px;">
+          1. Why Document Structure Matters
+        </h2>
+        <p>
+          Every modern web application begins with a valid <strong>&lt;!DOCTYPE html&gt;</strong>
+          declaration, followed by the root <strong>&lt;html&gt;</strong> element containing
+          <strong>&lt;head&gt;</strong> metadata and visible <strong>&lt;body&gt;</strong> content.
+        </p>
+        <p>
+          Screen readers, search engines, and browsers rely on semantic tags such as
+          <strong>&lt;header&gt;</strong>, <strong>&lt;main&gt;</strong>,
+          <strong>&lt;section&gt;</strong>, and <strong>&lt;footer&gt;</strong> to understand
+          the hierarchy and meaning of each block of content.
+        </p>
+      </section>
+
+      <section>
+        <h2 style="font-size: 1.35rem; color: #1e293b; margin-top: 24px;">
+          2. Accessible Media &amp; Alternative Text
+        </h2>
+        <p>
+          Images should always include a descriptive <code>alt</code> attribute so assistive
+          technologies can convey the visual information when the image cannot be seen.
+        </p>
+
+        <figure style="margin: 20px 0; padding: 16px; background: #f1f5f9; border-radius: 10px;">
+          <img
+            src="./web-architecture.svg"
+            alt="Diagram illustrating a semantic HTML5 page layout with header, main article, aside sidebar, and footer landmarks"
+            style="width: 100%; height: auto; border-radius: 8px; display: block;"
+          />
+          <figcaption style="margin-top: 10px; font-size: 0.9rem; color: #475569;">
+            Figure 1: Visual overview of core HTML5 semantic landmarks.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h3 style="font-size: 1.1rem; color: #334155; margin-top: 20px;">
+          Key Elements Used on This Page
+        </h3>
+        <ul>
+          <li><code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html lang="en"&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code></li>
+          <li>Descriptive <code>&lt;title&gt;</code> tag in the document head</li>
+          <li>Logical heading hierarchy from <code>&lt;h1&gt;</code> to <code>&lt;h3&gt;</code></li>
+          <li>Structured <code>&lt;p&gt;</code> paragraphs and an accessible <code>&lt;img&gt;</code> with <code>alt</code> text</li>
+        </ul>
+      </section>
+
+      <footer style="margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.88rem; color: #64748b;">
+        Cognify Frontend Showcase — Task 1: Basic HTML Page
+      </footer>
+    </main>
+  </body>
+</html>

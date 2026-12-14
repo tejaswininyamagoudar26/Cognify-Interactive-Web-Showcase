@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 3: Responsive Design | Cognify Showcase</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header class="site-header">
+        <div class="logo">COGNIFY · Responsive</div>
+        <nav class="nav-list" aria-label="Demo Navigation">
+          <a href="#overview">Overview</a>
+          <a href="#cards">Breakpoints</a>
+          <a href="#summary">Summary</a>
+        </nav>
+        <div class="breakpoint-badge">
+          <span class="badge-desktop">Desktop (&gt; 900px)</span>
+          <span class="badge-tablet">Tablet (601px–900px)</span>
+          <span class="badge-mobile">Mobile (&le; 600px)</span>
+        </div>
+      </header>
+
+      <section id="overview" class="hero-banner">
+        <h1>Adaptive Layout Across Every Screen</h1>
+        <p>
+          Resize the browser window or use the Desktop / Tablet / Mobile preview buttons above
+          to watch real CSS <code>@media</code> queries reflow the navigation, typography, and
+          multi-column grid.
+        </p>
+      </section>
+
+      <main id="cards" class="responsive-grid">
+        <article class="feature-card">
+          <span class="card-tag">Desktop · 3 Columns</span>
+          <h2>Wide Viewport Grid</h2>
+          <p>
+            On screens wider than 900px, CSS Grid displays three balanced columns with generous
+            spacing and horizontal navigation.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="card-tag">Tablet · 2 Columns</span>
+          <h2>Medium Breakpoint</h2>
+          <p>
+            Between 601px and 900px, <code>@media (max-width: 900px)</code> transitions the grid
+            to two columns and tightens padding for comfortable reading.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="card-tag">Mobile · 1 Column</span>
+          <h2>Compact Stack</h2>
+          <p>
+            At 600px and below, <code>@media (max-width: 600px)</code> stacks all cards into a
+            single column and centers the header controls with zero horizontal scroll.
+          </p>
+        </article>
+      </main>
+
+      <footer id="summary" class="site-footer">
+        External Stylesheet: <code>style.css</code> · Powered by CSS Grid, Flexbox &amp; Media Queries
+      </footer>
+    </div>
+  </body>
+</html>

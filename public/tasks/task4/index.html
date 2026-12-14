@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 4: Interactive Button | Cognify Showcase</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="card">
+        <span class="eyebrow">Task 04 — JavaScript DOM Interaction</span>
+        <h1>Dynamic Background Color Switcher</h1>
+        <p class="subtitle">
+          Click the primary action button or choose a preset swatch below to dynamically update
+          the page background color using vanilla JavaScript.
+        </p>
+
+        <div class="status-panel" aria-live="polite">
+          <div class="swatch-preview" id="colorSwatch"></div>
+          <div>
+            <div class="status-label">Selected Background Color</div>
+            <div class="status-value" id="colorValue">Default Navy (#0B1124)</div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button type="button" id="changeColorBtn" class="btn btn-primary">
+            Change Background Color
+          </button>
+          <button type="button" id="resetColorBtn" class="btn btn-secondary">
+            Reset to Default
+          </button>
+        </div>
+
+        <div class="preset-group">
+          <span class="preset-label">Quick Presets:</span>
+          <div class="preset-buttons" id="presetContainer">
+            <button type="button" class="preset-btn" data-color="#1e1b4b" data-name="Deep Indigo">
+              Indigo
+            </button>
+            <button type="button" class="preset-btn" data-color="#0f766e" data-name="Ocean Teal">
+              Teal
+            </button>
+            <button type="button" class="preset-btn" data-color="#4c1d95" data-name="Royal Violet">
+              Violet
+            </button>
+            <button type="button" class="preset-btn" data-color="#1d4ed8" data-name="Electric Blue">
+              Blue
+            </button>
+            <button type="button" class="preset-btn" data-color="#831843" data-name="Crimson Rose">
+              Rose
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 5: API Integration | Cognify Showcase</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div>
+          <span class="eyebrow">Task 05 — Fetch API &amp; JSON</span>
+          <h1>JSONPlaceholder Live Posts</h1>
+          <p class="subtitle">
+            Retrieves live data from <code>https://jsonplaceholder.typicode.com/posts</code> using
+            native JavaScript <code>fetch()</code> with loading, error, and refresh states.
+          </p>
+        </div>
+
+        <button type="button" id="refreshBtn" class="btn-refresh">
+          Refresh Posts
+        </button>
+      </header>
+
+      <section id="statusBox" class="status-box" aria-live="polite"></section>
+
+      <section id="postsGrid" class="posts-grid" aria-label="Fetched API Posts"></section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
